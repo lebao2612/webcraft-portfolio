@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "shop-thoi-trang-aurora",
+    "title": "Aurora – Website bán hàng thời trang",
+    "shortDesc": "Cửa hàng thời trang online với giỏ hàng, thanh toán và quản lý đơn.",
+    "category": "E-commerce",
+    "techStack": ["Next.js", "Tailwind CSS", "Stripe", "PostgreSQL"],
+    "thumbnail": "/projects/shop-thoi-trang-aurora/1-home.png",
+    "images": [
+      "/projects/shop-thoi-trang-aurora/1-home.png",
+      "/projects/shop-thoi-trang-aurora/2-products.png",
+      "/projects/shop-thoi-trang-aurora/3-detail.png"
+    ],
+    "demoUrl": "http://localhost:3001",
+    "featured": true,
+    "year": 2025,
+    "client": "Aurora Fashion",
+    "problem": "Khách hàng có cửa hàng offline, muốn bán online nhưng chưa có kênh nào ngoài Facebook, khó quản lý đơn và tồn kho.",
+    "solution": "Xây website thương mại điện tử với giỏ hàng, thanh toán online, trang quản trị đơn hàng và tồn kho, tối ưu hiển thị trên điện thoại.",
+    "result": "Tăng 40% đơn hàng trong 2 tháng đầu, giảm thời gian xử lý đơn nhờ quản lý tập trung."
+  },
+  {
+    "slug": "landing-page-khoa-hoc-eduvn",
+    "title": "EduVN – Landing page khóa học online",
+    "shortDesc": "Trang giới thiệu khóa học, tối ưu chuyển đổi và đăng ký học viên.",
+    "category": "Landing Page",
+    "techStack": ["Next.js", "Tailwind CSS", "Framer Motion"],
+    "thumbnail": "/projects/landing-page-khoa-hoc-eduvn/1-hero.png",
+    "images": [
+      "/projects/landing-page-khoa-hoc-eduvn/1-hero.png",
+      "/projects/landing-page-khoa-hoc-eduvn/2-courses.png"
+    ],
+    "demoUrl": "http://localhost:3002",
+    "featured": true,
+    "year": 2025,
+    "client": "EduVN",
+    "problem": "Trung tâm cần một trang đích để chạy quảng cáo, thu hút học viên đăng ký khóa học mới.",
+    "solution": "Thiết kế landing page tối ưu chuyển đổi: hero rõ ràng, phần lợi ích, đánh giá học viên, form đăng ký và nút liên hệ nổi.",
+    "result": "Tỷ lệ đăng ký từ quảng cáo đạt 8%, vượt mục tiêu ban đầu."
+  },
+  {
+    "slug": "dashboard-quan-ly-kho-stocky",
+    "title": "Stocky – Dashboard quản lý kho",
+    "shortDesc": "Ứng dụng web quản lý tồn kho, nhập xuất và báo cáo trực quan.",
+    "category": "Web App",
+    "techStack": ["React", "Node.js", "Express", "MongoDB", "Chart.js"],
+    "thumbnail": "/projects/dashboard-quan-ly-kho-stocky/1-overview.png",
+    "images": [
+      "/projects/dashboard-quan-ly-kho-stocky/1-overview.png",
+      "/projects/dashboard-quan-ly-kho-stocky/2-products.png",
+      "/projects/dashboard-quan-ly-kho-stocky/3-reports.png"
+    ],
+    "demoUrl": "http://localhost:3003",
+    "featured": true,
+    "year": 2024,
+    "client": "Stocky Logistics",
+    "problem": "Doanh nghiệp quản lý kho bằng Excel, dễ sai sót và không có báo cáo theo thời gian thực.",
+    "solution": "Xây web app quản lý nhập – xuất – tồn, phân quyền nhân viên, biểu đồ báo cáo trực quan và xuất file.",
+    "result": "Giảm 60% sai sót nhập liệu, nắm số liệu tồn kho theo thời gian thực."
+  },
+  {
+    "slug": "website-gioi-thieu-nha-hang-saveur",
+    "title": "Saveur – Website nhà hàng",
+    "shortDesc": "Trang giới thiệu nhà hàng kèm thực đơn và đặt bàn online.",
+    "category": "Website",
+    "techStack": ["Next.js", "Tailwind CSS"],
+    "thumbnail": "/projects/website-gioi-thieu-nha-hang-saveur/1-home.png",
+    "images": [
+      "/projects/website-gioi-thieu-nha-hang-saveur/1-home.png",
+      "/projects/website-gioi-thieu-nha-hang-saveur/2-menu.png"
+    ],
+    "demoUrl": "http://localhost:3004",
+    "featured": false,
+    "year": 2024,
+    "client": "Saveur Restaurant",
+    "problem": "Nhà hàng chưa có website, khách khó xem thực đơn và đặt bàn ngoài giờ.",
+    "solution": "Xây website giới thiệu không gian, thực đơn kèm hình ảnh, form đặt bàn online và bản đồ chỉ đường.",
+    "result": "Nhận đặt bàn online đều đặn, tăng nhận diện thương hiệu trên Google."
+  }
+]

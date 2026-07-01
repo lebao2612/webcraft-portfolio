@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Chị Hương",
+    "role": "Chủ shop thời trang Aurora",
+    "content": "Website chạy mượt, lên đơn dễ hơn hẳn. Bạn làm nhiệt tình, hỗ trợ nhanh khi mình cần chỉnh sửa.",
+    "rating": 5
+  },
+  {
+    "name": "Anh Tuấn",
+    "role": "Giám đốc EduVN",
+    "content": "Landing page đẹp và chuyên nghiệp, chạy quảng cáo ra đơn tốt. Rất hài lòng với chất lượng.",
+    "rating": 5
+  },
+  {
+    "name": "Anh Minh",
+    "role": "Quản lý kho Stocky",
+    "content": "Phần mềm quản lý kho đúng nhu cầu, tiết kiệm nhiều thời gian. Sẽ tiếp tục hợp tác lâu dài.",
+    "rating": 5
+  }
+]
