@@ -11,7 +11,7 @@
       "/projects/shop-thoi-trang-aurora/2-products.png",
       "/projects/shop-thoi-trang-aurora/3-detail.png"
     ],
-    "demoUrl": "http://localhost:3001",
+    "demoUrl": "https://aurora-fashion.vercel.app",
     "featured": true,
     "year": 2025,
     "client": "Aurora Fashion",
@@ -30,7 +30,7 @@
       "/projects/landing-page-khoa-hoc-eduvn/1-hero.png",
       "/projects/landing-page-khoa-hoc-eduvn/2-courses.png"
     ],
-    "demoUrl": "http://localhost:3002",
+    "demoUrl": "https://eduvn-landing.vercel.app",
     "featured": true,
     "year": 2025,
     "client": "EduVN",
@@ -50,7 +50,7 @@
       "/projects/dashboard-quan-ly-kho-stocky/2-products.png",
       "/projects/dashboard-quan-ly-kho-stocky/3-reports.png"
     ],
-    "demoUrl": "http://localhost:3003",
+    "demoUrl": "https://stocky-dashboard.vercel.app",
     "featured": true,
     "year": 2024,
     "client": "Stocky Logistics",
@@ -69,7 +69,7 @@
       "/projects/website-gioi-thieu-nha-hang-saveur/1-home.png",
       "/projects/website-gioi-thieu-nha-hang-saveur/2-menu.png"
     ],
-    "demoUrl": "http://localhost:3004",
+    "demoUrl": "https://saveur-restaurant-drab.vercel.app",
     "featured": false,
     "year": 2024,
     "client": "Saveur Restaurant",
